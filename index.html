@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#07080b" />
+    <meta name="theme-color" content="#0a0c0d" />
     <title>Haris Majeed Raja | AI Engineer</title>
     <meta name="description" content="Haris Majeed Raja, AI Engineer at MLBench in Lahore, Pakistan. Computer vision, document AI, LLM and RAG systems. Portfolio, projects and résumé." />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -43,22 +43,27 @@
     </script>
     <style>
       * { box-sizing: border-box; }
-      body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #07080b; color: #ece8df; font: 16px/1.6 system-ui, sans-serif; padding: 2rem; }
-      main { display: flex; gap: 1.6rem; align-items: center; flex-wrap: wrap; max-width: 640px; }
-      img { width: 120px; height: auto; border: 1px solid rgba(236, 232, 223, 0.14); }
-      h1 { font: 400 clamp(2.2rem, 7vw, 3.4rem) / 1 Georgia, serif; margin: 0 0 0.4rem; }
-      p { margin: 0 0 1rem; color: rgba(236, 232, 223, 0.7); }
-      a.go { display: inline-block; background: #ff5a2c; color: #07080b; padding: 0.9rem 1.4rem; text-decoration: none; letter-spacing: 0.12em; font: 600 0.78rem monospace; text-transform: uppercase; }
+      body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #0a0c0d; color: #e9ecea; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 2rem; overflow-x: hidden; }
+      main { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3rem; align-items: end; width: min(980px, 100%); }
+      .tag { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.9rem; border: 1px solid rgba(233, 236, 234, 0.14); border-radius: 99px; font: 500 0.78rem ui-monospace, "JetBrains Mono", Consolas, monospace; color: #8a9490; margin: 0 0 1.4rem; white-space: nowrap; }
+      .tag i { width: 7px; height: 7px; border-radius: 50%; background: #5ff0c8; }
+      h1 { font: 700 clamp(3rem, 11vw, 7rem) / 0.92 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: -0.045em; margin: 0 0 1.4rem; }
+      p { margin: 0 0 2rem; color: #8a9490; max-width: 34ch; }
+      a.go { display: inline-block; background: #5ff0c8; color: #04130f; padding: 0.95rem 1.5rem; border-radius: 12px; text-decoration: none; font-weight: 600; transition: transform 0.3s cubic-bezier(0.62, 0.05, 0.01, 0.99); }
+      a.go:hover { transform: translateY(-2px); }
+      img { display: block; width: clamp(180px, 28vw, 300px); height: auto; }
+      @media (max-width: 640px) { main { grid-template-columns: 1fr; gap: 2rem; } img { width: 200px; order: -1; } }
     </style>
   </head>
   <body>
     <main>
-      <img src="/portfolio/haris.jpg" width="210" height="280" alt="Haris Majeed Raja" />
       <div>
+        <p class="tag"><i></i>AI Engineer at MLBench, Lahore</p>
         <h1>Haris Majeed Raja</h1>
-        <p>AI Engineer at MLBench in Lahore. Computer vision, document AI, LLMs and RAG.</p>
-        <a class="go" href="/portfolio/">Open my portfolio →</a>
+        <p>Computer vision, document AI, LLMs and RAG, from annotation to production.</p>
+        <a class="go" href="/portfolio/">Open my portfolio</a>
       </div>
+      <img src="/portfolio/me.webp" width="768" height="1024" alt="Haris Majeed Raja" />
     </main>
   </body>
 </html>
