@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://harismajeed05.github.io/sitemap.xml
 Sitemap: https://harismajeed05.github.io/portfolio/sitemap-index.xml
