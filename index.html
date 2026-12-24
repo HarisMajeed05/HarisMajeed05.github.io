@@ -6,15 +6,15 @@
     <title>Haris Majeed Raja | Computer Vision Engineer</title>
     <meta name="description" content="Haris Majeed Raja, Computer Vision Engineer at Orzeh Technologies and AI Engineer at MLBench in Lahore, Pakistan. Open my portfolio, projects and résumé." />
     <meta name="author" content="Haris Majeed Raja" />
-    <meta name="theme-color" content="#04181c" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#cbc3b8" />
+    <meta name="color-scheme" content="light" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="https://harismajeed05.github.io/" />
     <link rel="icon" type="image/svg+xml" href="/portfolio/favicon.svg" />
     <link rel="apple-touch-icon" href="/portfolio/apple-touch-icon.png" />
     <link rel="me" href="https://github.com/HarisMajeed05" />
     <link rel="me" href="https://www.linkedin.com/in/haris-majeed-raja" />
-    <link rel="preload" href="/zalando-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/portfolio/me.webp" as="image" type="image/webp" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Haris Majeed Raja" />
@@ -25,7 +25,7 @@
     <meta property="og:image" content="https://harismajeed05.github.io/portfolio/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Haris Majeed Raja in deep teal, with the face in colour inside a detection box" />
+    <meta property="og:image:alt" content="The name Haris Majeed Raja in sunlit concrete letters, with an ochre figure walking past inside a detection box" />
     <meta name="twitter:card" content="summary_large_image" />
     <!-- Google reads the site name from this block on the root page of the domain,
          so this is what replaces "GitHub Pages documentation" in search results.
@@ -60,69 +60,40 @@
       }
     </script>
     <style>
-      @font-face { font-family: "Zalando Sans"; src: url("/zalando-sans.woff2") format("woff2"); font-weight: 200 900; font-stretch: 100% 125%; font-display: swap; }
-      /* the same film colours as my portfolio: deep teal everywhere, warm colour only inside the box */
-      :root { --black: #04181c; --mid: #41787c; --white: #eef5f1; --hot: #ffe6a3; --pad: clamp(20px, 3.2vw, 64px); --out: cubic-bezier(0.16, 1, 0.3, 1); }
+      @font-face { font-family: "Familjen Grotesk"; src: url("/familjen-grotesk.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+      /* the same two colours as my portfolio: warm concrete, and vermilion for what a camera should notice */
+      :root { --stone: #cbc3b8; --pale: #e4ded4; --ink: #1a1113; --hot: #c2361c; --white: #f8f1e7; --pad: clamp(20px, 3.6vw, 72px); --out: cubic-bezier(0.16, 1, 0.3, 1); }
       * { box-sizing: border-box; margin: 0; }
-      html { background: var(--black); color: var(--white); font: 400 18px/1.5 "Zalando Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-size-adjust: 100%; }
+      html { background: var(--stone); color: var(--ink); font: 500 18px/1.45 "Familjen Grotesk", system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-size-adjust: 100%; }
       a { color: inherit; }
       :focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
-      main { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 40px var(--pad) clamp(34px, 6vh, 68px); background: radial-gradient(75% 90% at 68% 22%, #3a6d72, #1b454b 46%, var(--black) 88%); }
-      main::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgb(4 24 28 / 0.86) 62%, var(--black)); }
-      .txt { position: relative; z-index: 2; }
+      main { min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 40px clamp(32px, 6vw, 120px); padding: 40px var(--pad); background: linear-gradient(115deg, var(--pale), var(--stone) 62%, #b3a99c); }
 
-      /* my photo twice: once in film colours, once in real colours and cut to the box */
-      .pic { position: absolute; left: 68%; bottom: -14%; height: 112%; aspect-ratio: 3 / 4; translate: -50% 0; }
-      .pic img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-      .film { filter: url(#film); }
-      .real { background: #13082a; clip-path: inset(11.5% 39% 62% 34.5%); animation: cut 1.5s 0.35s var(--out) both; }
-      .box { --c: linear-gradient(var(--hot) 0 0); position: absolute; inset: 11.5% 39% 62% 34.5%; outline: 1px solid rgb(255 230 163 / 0.3); background: var(--c) 0 0 / 18px 2px, var(--c) 0 0 / 2px 18px, var(--c) 100% 0 / 18px 2px, var(--c) 100% 0 / 2px 18px, var(--c) 0 100% / 18px 2px, var(--c) 0 100% / 2px 18px, var(--c) 100% 100% / 18px 2px, var(--c) 100% 100% / 2px 18px; background-repeat: no-repeat; animation: lock 1.5s 0.35s var(--out) both; }
-      .box b { position: absolute; left: -1px; bottom: 100%; padding: 2px 9px 3px; background: var(--hot); color: #13082a; font-size: 14px; font-weight: 500; white-space: nowrap; }
-      @keyframes cut { from { clip-path: inset(6% 14% 3% 14%); } }
-      @keyframes lock { from { inset: 6% 14% 3% 14%; } }
+      /* my photo in front of the sun, with the detector on my face */
+      .pic { position: relative; height: min(76svh, 820px); aspect-ratio: 3 / 4; background: radial-gradient(circle at 50% 42%, #e0913a 0 39.8%, transparent 40%), linear-gradient(#cf4a22, #a8300f); box-shadow: 0 34px 60px -26px rgb(26 17 19 / 0.55); }
+      .pic img { width: 100%; height: 100%; display: block; }
+      .box { --c: linear-gradient(var(--white) 0 0); position: absolute; inset: 11.5% 39% 62% 34.5%; background: var(--c) 0 0 / 18px 2px, var(--c) 0 0 / 2px 18px, var(--c) 100% 0 / 18px 2px, var(--c) 100% 0 / 2px 18px, var(--c) 0 100% / 18px 2px, var(--c) 0 100% / 2px 18px, var(--c) 100% 100% / 18px 2px, var(--c) 100% 100% / 2px 18px; background-repeat: no-repeat; animation: lock 1.5s 0.35s var(--out) both; }
+      .box b { position: absolute; left: 0; bottom: calc(100% + 4px); padding: 3px 9px 5px; background: var(--white); color: var(--hot); font-size: 14px; line-height: 1.2; font-weight: 600; white-space: nowrap; }
+      @keyframes lock { from { inset: 3%; } }
 
-      h1 { font-size: clamp(48px, 9.1vw, 178px); font-stretch: 125%; font-weight: 300; line-height: 1; letter-spacing: -0.06em; margin-left: -0.045em; white-space: nowrap; }
-      .row { display: flex; justify-content: space-between; align-items: end; gap: 28px 40px; margin-top: clamp(20px, 3.6vh, 40px); }
-      .row p { max-width: 27em; font-size: 21px; line-height: 1.4; }
-      .go { flex: none; display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; background: var(--white); color: var(--black); font-weight: 500; text-decoration: none; transition: background 0.25s; }
-      .go:hover { background: var(--hot); }
-      ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: clamp(22px, 4vh, 40px); font-size: 17px; }
+      h1 { font-size: clamp(56px, 9.6vw, 190px); font-weight: 700; line-height: 0.88; letter-spacing: -0.045em; margin-left: -0.04em; }
+      h1 span { display: block; }
+      .row p { max-width: 24em; margin: clamp(20px, 3.4vh, 38px) 0 clamp(18px, 3vh, 30px); font-size: 21px; line-height: 1.35; }
+      .go { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; background: var(--hot); color: var(--white); font-weight: 600; text-decoration: none; transition: background 0.25s; }
+      .go:hover { background: var(--ink); }
+      ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 26px; max-width: 40em; margin-top: clamp(22px, 4vh, 40px); font-size: 17px; }
       li a { display: inline-block; padding: 6px 0; text-decoration-thickness: 1px; text-underline-offset: 0.22em; transition: text-underline-offset 0.3s var(--out); }
       li a:hover { text-underline-offset: 0.36em; }
 
-      @media (max-width: 1000px) {
-        /* the photo has a fixed place at the top and the text always starts below my face */
-        main { --h: clamp(460px, 74svh, 860px); padding-top: calc(var(--h) * 0.46); }
-        .pic { left: 50%; bottom: auto; top: calc(var(--h) * -0.03); height: var(--h); }
-        main::after { inset: calc(var(--h) * 0.36) 0 0; }
-        h1 { white-space: normal; font-size: clamp(50px, 14.6vw, 118px); line-height: 0.92; }
-        .row { flex-direction: column; align-items: flex-start; }
-        .row p { font-size: 18px; }
-      }
-      /* a phone on its side: text left, photo right */
-      @media (max-height: 520px) and (max-width: 1000px) { main { --h: 430px; padding-top: 40px; } .pic { left: 80%; } h1 { font-size: 46px; } .row p { max-width: 21em; } ul { max-width: 30em; } }
-      @media (prefers-reduced-motion: reduce) { .real, .box { animation: none; } }
+      @media (max-width: 1000px) and (orientation: portrait) { main { grid-template-columns: 1fr; padding-top: 24px; } .pic { order: -1; height: auto; width: min(66vw, 420px); } h1 { font-size: clamp(52px, 16.4vw, 130px); } .row p { font-size: 18px; } }
+      @media (max-height: 520px) { h1 { font-size: 52px; } }
+      @media (prefers-reduced-motion: reduce) { .box { animation: none; } }
     </style>
   </head>
   <body>
-    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
-      <filter id="film" color-interpolation-filters="sRGB">
-        <feColorMatrix type="matrix" values=".3 .59 .11 0 0  .3 .59 .11 0 0  .3 .59 .11 0 0  0 0 0 1 0" />
-        <feComponentTransfer>
-          <feFuncR type="table" tableValues=".016 .255 .933" />
-          <feFuncG type="table" tableValues=".094 .47 .969" />
-          <feFuncB type="table" tableValues=".11 .486 .949" />
-        </feComponentTransfer>
-      </filter>
-    </svg>
     <main>
-      <div class="pic">
-        <img class="film" src="/portfolio/me.webp" width="768" height="1024" alt="Portrait of Haris Majeed Raja, computer vision engineer" />
-        <img class="real" src="/portfolio/me.webp" width="768" height="1024" alt="" />
-        <span class="box" aria-hidden="true"><b>that's me</b></span>
-      </div>
       <div class="txt">
-        <h1>Haris Majeed Raja</h1>
+        <h1><span>Haris </span><span>Majeed </span><span>Raja</span></h1>
         <div class="row">
           <p>I teach cameras what to look for. Computer vision engineer at Orzeh Technologies and MLBench, in Lahore.</p>
           <a class="go" href="/portfolio/">Open my portfolio</a>
@@ -132,9 +103,14 @@
           <li><a href="/portfolio/work/kitchen-edge/">Kitchen behaviour on a TV box</a></li>
           <li><a href="/portfolio/work/football-analytics/">Football match analytics</a></li>
           <li><a href="/portfolio/work/taekwondo-analytics/">Taekwondo match analytics</a></li>
+          <li><a href="/portfolio/notes/">Technical notes</a></li>
           <li><a href="https://github.com/HarisMajeed05">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/haris-majeed-raja">LinkedIn</a></li>
         </ul>
+      </div>
+      <div class="pic">
+        <img src="/portfolio/me.webp" width="768" height="1024" alt="Portrait of Haris Majeed Raja, computer vision engineer" />
+        <span class="box" aria-hidden="true"><b>that's me</b></span>
       </div>
     </main>
   </body>
